@@ -86,7 +86,7 @@ abreviado. Es la razon por la que los graficos dicen "$354 MM" en vez de "354083
 
 ### Seccion 1 - Carga y validacion
 
-En lugar de una ruta fija como `C:\Users\juani\...`, el codigo recorre una lista de rutas posibles
+En lugar de una ruta fija como `C:\Users\jermein\...`, el codigo recorre una lista de rutas posibles
 y se queda con la primera que exista. Despues compara el numero de filas con las 2.000.000
 esperadas y avisa si no coinciden.
 
