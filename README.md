@@ -1,4 +1,4 @@
-# Trabajo Final de Mineria de Datos - Grupo 3 (TechNova)
+# Segmentación de Clientes y Estrategia de Crecimiento Basada en Datos - Grupo 3 (TechNova)
 
 Guia completa del proyecto: que hay en cada archivo, que hace cada parte del codigo, que se
 corrigio frente a la version anterior y como exponerlo paso a paso.
